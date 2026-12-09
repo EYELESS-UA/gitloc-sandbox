@@ -1,0 +1,2 @@
+{"project_name":"Sandbox","source_locale":"en","target_locales":["uk"],"files":[
+ {"id":"ui","parser":"json_nested","source_path":"en/ui.json","target_path_template":"{locale}/ui.json"}]}
