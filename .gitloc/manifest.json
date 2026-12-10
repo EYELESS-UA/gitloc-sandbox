@@ -1,0 +1,12 @@
+{
+  "$schema": "https://gitloc.dev/schemas/manifest.v1.json",
+  "team": [
+    {
+      "github_username": "EYELESS-UA",
+      "role": "coordinator",
+      "locales": [
+        "uk"
+      ]
+    }
+  ]
+}
