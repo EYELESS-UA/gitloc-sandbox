@@ -1,0 +1,19 @@
+{
+  "$schema": "https://gitloc.dev/schemas/glossary.v1.json",
+  "terms": [
+    {
+      "id": "term_yes",
+      "source": "Yes",
+      "case_sensitive": false,
+      "translations": {
+        "uk": {
+          "primary": "Так",
+          "forbidden": [
+            "Да"
+          ]
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-10T21:52:18Z"
+}
